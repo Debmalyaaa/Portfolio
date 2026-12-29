@@ -84,7 +84,7 @@ I enjoy working on real-world problems involving:
 ## 📬 Contact Me
 
 - 📧 Email: *your-email@example.com*  
-- 🔗 LinkedIn: *your-linkedin-profile*  
+- 🔗 LinkedIn: [Debmalya Debnath](https://www.linkedin.com/in/debmalya-debnath-119b89278/)
 - 💻 GitHub: https://github.com/debmalyaaa  
 
 ---
